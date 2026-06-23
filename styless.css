@@ -1,0 +1,200 @@
+/* Custom Variables */
+
+:root {
+
+    --primary-color: #5B9BD5;
+
+    --dark-color: #1a1a1a;
+
+    --light-gray: #f8f9fa;
+
+}
+
+
+
+body {
+
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+
+    color: #333;
+
+    line-height: 1.6;
+
+    scroll-behavior: smooth;
+
+}
+
+
+
+/* Hero Section */
+
+.hero-section {
+
+    height: 60vh;
+
+    background-color: #3d3b3a ;
+
+    background-size: cover;
+
+    background-position: center;
+   
+
+}
+
+.hero-subtitle {
+    color: #5B9BD5;
+}
+
+/* Section Styling */
+
+.section-title {
+    position: relative;
+    padding-bottom: 15px;
+    margin-bottom: 40px;
+    font-weight: 700;
+    font-style: #5B9BD5;
+}
+
+
+
+
+.section-title::after {
+
+    content: '';
+
+    position: absolute;
+
+    left: 0;
+
+    bottom: 0;
+
+    width: 50px;
+
+    height: 3px;
+
+    background-color: var(--primary-color);
+
+}
+
+
+
+.text-center.section-title::after {
+
+    left: 50%;
+
+    transform: translateX(-50%);
+
+}
+
+
+
+/* Experience Cards */
+
+.experience-card {
+
+    background: #fff;
+
+    padding: 25px;
+
+    border-radius: 8px;
+
+    border-left: 5px solid var(--primary-color);
+
+    transition: transform 0.3s ease;
+
+}
+
+
+
+.experience-card:hover {
+
+    transform: translateY(-5px);
+
+}
+
+
+
+.experience-card h3 {
+
+    font-size: 1.5rem;
+
+    margin-bottom: 5px;
+
+    color: var(--dark-color);
+
+}
+
+.experience-card h5 {
+    color: #5B9BD5  /* This matches your logo color */
+    font-weight: 600;
+}
+
+
+
+/* Navigation */
+
+.navbar {
+    transition: background 0.3s ease;
+    font-weight: 500;
+}
+
+
+
+
+.nav-link {
+
+    text-transform: uppercase;
+
+    font-size: 0.9rem;
+
+    letter-spacing: 1px;
+
+}
+
+
+
+/* Custom Lists */
+
+.custom-list {
+
+    list-style: none;
+
+    padding-left: 0;
+
+}
+
+
+
+.custom-list li::before {
+
+    content: "•";
+
+    color: var(--primary-color);
+
+    font-weight: bold;
+
+    display: inline-block;
+
+    width: 1em;
+
+    margin-left: -1em;
+
+}
+
+
+#education .border-left {
+    border-left: 5px solid #5B9BD5 !important; /* Uses your professional blue */
+}
+
+
+
+/* Footer Links */
+
+footer a:hover {
+
+    color: var(--primary-color) !important;
+
+    text-decoration: none;
+
+}
+
